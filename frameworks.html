@@ -1,0 +1,130 @@
+<!-- =========================
+FILE: frameworks.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frameworks | Monika Sharma</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f5f7fb;
+  color:#1c1c1c;
+}
+
+nav{
+  background:#081b33;
+  padding:18px 10%;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-right:22px;
+  font-weight:600;
+}
+
+.container{
+  padding:80px 10%;
+}
+
+h1{
+  color:#081b33;
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.framework-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:24px;
+  margin-top:40px;
+}
+
+.framework{
+  background:white;
+  padding:28px;
+  border-radius:16px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.framework h2{
+  color:#081b33;
+}
+
+.tag{
+  display:inline-block;
+  margin-top:12px;
+  background:#081b33;
+  color:white;
+  padding:6px 12px;
+  border-radius:40px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="frameworks.html">Frameworks</a>
+  <a href="writing.html">Writing</a>
+  <a href="speaking.html">Speaking</a>
+  <a href="about.html">About</a>
+</nav>
+
+<div class="container">
+
+<h1>AI Frameworks & Playbooks</h1>
+
+<p>
+A collection of enterprise-ready frameworks, AI operating models,
+RAG architectures, and implementation methodologies.
+</p>
+
+<div class="framework-grid">
+
+<div class="framework">
+  <h2>Enterprise RAG Blueprint</h2>
+  <p>
+    End-to-end architecture for scalable Retrieval-Augmented Generation systems.
+  </p>
+  <span class="tag">RAG</span>
+</div>
+
+<div class="framework">
+  <h2>Multi-Agent AI Orchestration</h2>
+  <p>
+    Framework for orchestrating specialized AI agents using LangGraph + MCP + A2A.
+  </p>
+  <span class="tag">Multi-Agent</span>
+</div>
+
+<div class="framework">
+  <h2>AI Governance Framework</h2>
+  <p>
+    Responsible AI lifecycle covering observability, hallucination monitoring,
+    evaluation, and compliance.
+  </p>
+  <span class="tag">Governance</span>
+</div>
+
+<div class="framework">
+  <h2>LLMOps Maturity Model</h2>
+  <p>
+    Enterprise operational framework for deploying and scaling LLM systems.
+  </p>
+  <span class="tag">LLMOps</span>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
